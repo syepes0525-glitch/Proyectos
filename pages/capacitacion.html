@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capacitación – Mining & Environment SAS ESP</title>
+  <meta name="description" content="Programas de formación y capacitación especializada para el sector minero-ambiental colombiano." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛏️</text></svg>" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .course-card { background:#fff; border-radius:16px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,.08); border:1px solid #eee; transition:.3s; }
+    .course-card:hover { transform:translateY(-4px); box-shadow:0 8px 32px rgba(0,0,0,.15); }
+    .course-header { padding:28px 24px 20px; }
+    .course-body { padding:0 24px 24px; }
+    .course-badge { display:inline-block; font-size:.73rem; font-weight:700; padding:4px 12px; border-radius:50px; margin-bottom:12px; }
+    .badge-presencial { background:#e8f5ee; color:#1a4a2e; }
+    .badge-virtual { background:rgba(21,101,160,.1); color:#0d3349; }
+    .badge-hibrido { background:rgba(249,168,37,.12); color:#5d4037; }
+    .course-card h3 { color:#1a4a2e; margin-bottom:10px; font-size:1.1rem; }
+    .course-card p { color:#757575; font-size:.9rem; margin-bottom:16px; }
+    .course-meta { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px; }
+    .course-meta span { display:flex; align-items:center; gap:5px; font-size:.8rem; color:#757575; background:#f5f5f5; padding:4px 10px; border-radius:50px; }
+    .course-price { font-size:1.3rem; font-weight:800; color:#2d7a4f; margin-bottom:16px; }
+    .course-price small { font-size:.75rem; font-weight:400; color:#757575; }
+    .courses-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:24px; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <div class="logo-icon">⛏️</div>
+        <div class="logo-text"><strong>Mining &amp; Environment</strong><span>SAS ESP · Colombia</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="capacitacion.html" class="active">Capacitación</a></li>
+        <li><a href="contacto.html" class="nav-cta">Contáctenos</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-content container">
+      <div class="breadcrumb"><a href="../index.html">Inicio</a><span>/</span><span>Capacitación</span></div>
+      <h1>Formación Especializada</h1>
+      <p>Programas diseñados por expertos del sector minero-ambiental para potenciar el talento humano de tu empresa.</p>
+    </div>
+  </div>
+
+  <!-- WHY TRAIN -->
+  <section class="section-light">
+    <div class="container">
+      <h2 class="section-title">¿Por qué capacitarse con <span class="highlight">nosotros?</span></h2>
+      <p class="section-subtitle">Nuestros programas combinan teoría actualizada con aplicación práctica en campo.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;">
+        <div style="text-align:center;padding:32px 20px;background:var(--green-pale);border-radius:16px;">
+          <div style="font-size:2.5rem;margin-bottom:12px;">👨‍🏫</div>
+          <h4 style="color:var(--green-dark);margin-bottom:8px;">Docentes Expertos</h4>
+          <p style="color:var(--gray-600);font-size:.88rem;">Profesionales con experiencia real en el sector, no solo académica.</p>
+        </div>
+        <div style="text-align:center;padding:32px 20px;background:var(--green-pale);border-radius:16px;">
+          <div style="font-size:2.5rem;margin-bottom:12px;">📜</div>
+          <h4 style="color:var(--green-dark);margin-bottom:8px;">Certificación Avalada</h4>
+          <p style="color:var(--gray-600);font-size:.88rem;">Certificados reconocidos por el SENA y el Ministerio de Minas.</p>
+        </div>
+        <div style="text-align:center;padding:32px 20px;background:var(--green-pale);border-radius:16px;">
+          <div style="font-size:2.5rem;margin-bottom:12px;">🏭</div>
+          <h4 style="color:var(--green-dark);margin-bottom:8px;">Práctica en Campo</h4>
+          <p style="color:var(--gray-600);font-size:.88rem;">Visitas técnicas a operaciones mineras reales durante el programa.</p>
+        </div>
+        <div style="text-align:center;padding:32px 20px;background:var(--green-pale);border-radius:16px;">
+          <div style="font-size:2.5rem;margin-bottom:12px;">🖥️</div>
+          <h4 style="color:var(--green-dark);margin-bottom:8px;">Modalidades Flexibles</h4>
+          <p style="color:var(--gray-600);font-size:.88rem;">Presencial, virtual e híbrida para adaptarse a tu disponibilidad.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURSOS -->
+  <section class="section-gray">
+    <div class="container">
+      <h2 class="section-title">Catálogo de <span class="highlight">Cursos</span></h2>
+      <p class="section-subtitle">Programas formativos actualizados con la normatividad colombiana vigente.</p>
+      <div class="courses-grid">
+
+        <div class="course-card">
+          <div class="course-header" style="background:linear-gradient(135deg,var(--green-dark),var(--green-mid));">
+            <span class="course-badge badge-presencial" style="background:rgba(255,255,255,.2);color:#fff;">Presencial / Virtual</span>
+            <div style="font-size:2.5rem;margin-bottom:8px;">⛑️</div>
+          </div>
+          <div class="course-body">
+            <h3>Seguridad e Higiene Minera</h3>
+            <p>Normatividad en SST para el sector extractivo, identificación y control de riesgos, EPP, manejo de explosivos y primeros auxilios en mina.</p>
+            <div class="course-meta">
+              <span>⏱ 40 horas</span>
+              <span>👥 Máx. 20 estudiantes</span>
+              <span>📅 Mensual</span>
+            </div>
+            <p class="course-price">$850.000 COP <small>/ participante</small></p>
+            <a href="contacto.html" class="btn btn-primary" style="width:100%;justify-content:center;">Inscribirse</a>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-header" style="background:linear-gradient(135deg,var(--green-mid),#4caf7d);">
+            <span class="course-badge badge-virtual" style="background:rgba(255,255,255,.2);color:#fff;">Virtual</span>
+            <div style="font-size:2.5rem;margin-bottom:8px;">🌿</div>
+          </div>
+          <div class="course-body">
+            <h3>Gestión Ambiental en Minería</h3>
+            <p>Normatividad ambiental colombiana, licenciamiento, elaboración de PMA, monitoreo y reporte ante autoridades ambientales.</p>
+            <div class="course-meta">
+              <span>⏱ 60 horas</span>
+              <span>👥 Máx. 30 estudiantes</span>
+              <span>📅 Bimestral</span>
+            </div>
+            <p class="course-price">$1.200.000 COP <small>/ participante</small></p>
+            <a href="contacto.html" class="btn btn-primary" style="width:100%;justify-content:center;">Inscribirse</a>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-header" style="background:linear-gradient(135deg,var(--blue-dark),var(--blue-mid));">
+            <span class="course-badge badge-hibrido" style="background:rgba(255,255,255,.2);color:#fff;">Híbrido</span>
+            <div style="font-size:2.5rem;margin-bottom:8px;">⚙️</div>
+          </div>
+          <div class="course-body">
+            <h3>Planeación y Diseño Minero</h3>
+            <p>Metodologías de planeación, software de diseño minero (Surpac, AutoCAD), optimización de pit y programación de producción.</p>
+            <div class="course-meta">
+              <span>⏱ 80 horas</span>
+              <span>👥 Máx. 15 estudiantes</span>
+              <span>📅 Trimestral</span>
+            </div>
+            <p class="course-price">$1.800.000 COP <small>/ participante</small></p>
+            <a href="contacto.html" class="btn btn-primary" style="width:100%;justify-content:center;">Inscribirse</a>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-header" style="background:linear-gradient(135deg,#5d4037,#795548);">
+            <span class="course-badge badge-presencial" style="background:rgba(255,255,255,.2);color:#fff;">Presencial</span>
+            <div style="font-size:2.5rem;margin-bottom:8px;">🏔️</div>
+          </div>
+          <div class="course-body">
+            <h3>Geotecnia y Estabilidad de Taludes</h3>
+            <p>Análisis de estabilidad, clasificación de macizos rocosos, instrumentación geotécnica y diseño de medidas de control.</p>
+            <div class="course-meta">
+              <span>⏱ 48 horas</span>
+              <span>👥 Máx. 18 estudiantes</span>
+              <span>📅 Trimestral</span>
+            </div>
+            <p class="course-price">$1.400.000 COP <small>/ participante</small></p>
+            <a href="contacto.html" class="btn btn-primary" style="width:100%;justify-content:center;">Inscribirse</a>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-header" style="background:linear-gradient(135deg,#f9a825,#f57f17);">
+            <span class="course-badge badge-virtual" style="background:rgba(255,255,255,.2);color:#fff;">Virtual</span>
+            <div style="font-size:2.5rem;margin-bottom:8px;">📋</div>
+          </div>
+          <div class="course-body">
+            <h3>Normatividad Minera Colombiana</h3>
+            <p>Código de Minas, política minera nacional, trámites ante ANM y Ministerio de Minas, contratos de concesión y regalías.</p>
+            <div class="course-meta">
+              <span>⏱ 32 horas</span>
+              <span>👥 Máx. 40 estudiantes</span>
+              <span>📅 Mensual</span>
+            </div>
+            <p class="course-price">$650.000 COP <small>/ participante</small></p>
+            <a href="contacto.html" class="btn btn-primary" style="width:100%;justify-content:center;">Inscribirse</a>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-header" style="background:linear-gradient(135deg,#1a4a2e,#4caf7d);">
+            <span class="course-badge badge-hibrido" style="background:rgba(255,255,255,.2);color:#fff;">Híbrido</span>
+            <div style="font-size:2.5rem;margin-bottom:8px;">🌱</div>
+          </div>
+          <div class="course-body">
+            <h3>Restauración y Cierre de Minas</h3>
+            <p>Planificación del cierre, rehabilitación morfológica, revegetalización con especies nativas y gestión de pasivos ambientales.</p>
+            <div class="course-meta">
+              <span>⏱ 56 horas</span>
+              <span>👥 Máx. 20 estudiantes</span>
+              <span>📅 Semestral</span>
+            </div>
+            <p class="course-price">$1.500.000 COP <small>/ participante</small></p>
+            <a href="contacto.html" class="btn btn-primary" style="width:100%;justify-content:center;">Inscribirse</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- IN-COMPANY -->
+  <section class="section-green">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="label">Capacitación In-Company</p>
+          <h2>Formación a la <span class="highlight">Medida</span></h2>
+          <p>Diseñamos programas de capacitación personalizados para tu empresa, adaptados a tus procesos, normatividad aplicable y necesidades específicas de formación.</p>
+          <div class="values-list">
+            <div class="value-item"><div class="value-icon">🏭</div><div class="value-text"><strong>Capacitación en tus instalaciones</strong><span>Formación en el contexto real de la operación minera.</span></div></div>
+            <div class="value-item"><div class="value-icon">📊</div><div class="value-text"><strong>Diagnóstico de necesidades</strong><span>Análisis previo para diseñar el programa más efectivo.</span></div></div>
+            <div class="value-item"><div class="value-icon">📜</div><div class="value-text"><strong>Certificación para todos los participantes</strong><span>Reconocida por entidades del sector.</span></div></div>
+          </div>
+          <br>
+          <a href="contacto.html" class="btn btn-primary">Solicitar Propuesta →</a>
+        </div>
+        <div style="height:350px;border-radius:16px;background:linear-gradient(135deg,var(--green-dark),var(--blue-dark));display:flex;align-items:center;justify-content:center;font-size:6rem;">🎓</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><div class="footer-logo"><div class="logo-icon">⛏️</div><div class="logo-text"><strong>Mining &amp; Environment</strong><span>SAS ESP</span></div></div><p>Empresa colombiana especializada en servicios técnicos y ambientales para el sector minero.</p><div class="social-links"><a href="#" class="social-link">💼</a><a href="#" class="social-link">📘</a><a href="#" class="social-link">📸</a></div></div>
+        <div class="footer-col"><h4>Servicios</h4><ul><li><a href="servicios.html">▸ Consultoría Minera</a></li><li><a href="servicios.html">▸ Gestión Ambiental</a></li><li><a href="servicios.html">▸ Ingeniería</a></li><li><a href="capacitacion.html">▸ Capacitación</a></li></ul></div>
+        <div class="footer-col"><h4>Empresa</h4><ul><li><a href="nosotros.html">▸ Quiénes Somos</a></li><li><a href="proyectos.html">▸ Proyectos</a></li><li><a href="contacto.html">▸ Contáctenos</a></li></ul></div>
+        <div class="footer-col"><h4>Contacto</h4><ul><li><a href="tel:+5716000000">▸ +57 (1) 600-0000</a></li><li><a href="mailto:info@miningenvironment.com.co">▸ info@miningenvironment.com.co</a></li><li><a href="#">▸ Bogotá D.C., Colombia</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2024 Mining &amp; Environment SAS ESP. Todos los derechos reservados.</span><span>NIT: 900.XXX.XXX-X</span></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/573000000000" class="whatsapp-fab" target="_blank">💬</a>
+  <button class="scroll-top">↑</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

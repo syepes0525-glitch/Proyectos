@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto – Mining & Environment SAS ESP</title>
+  <meta name="description" content="Contáctanos para consultas, cotizaciones y más información sobre nuestros servicios minero-ambientales." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛏️</text></svg>" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <div class="logo-icon">⛏️</div>
+        <div class="logo-text"><strong>Mining &amp; Environment</strong><span>SAS ESP · Colombia</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="proyectos.html">Proyectos</a></li>
+        <li><a href="capacitacion.html">Capacitación</a></li>
+        <li><a href="contacto.html" class="nav-cta active">Contáctenos</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-content container">
+      <div class="breadcrumb"><a href="../index.html">Inicio</a><span>/</span><span>Contacto</span></div>
+      <h1>Contáctenos</h1>
+      <p>Estamos listos para ayudarte. Escríbenos y un experto te contactará en menos de 24 horas hábiles.</p>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section class="section-light">
+    <div class="container">
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <p class="label" style="color:var(--green-mid);font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:1.5px;margin-bottom:12px;">Información de Contacto</p>
+          <h2 style="color:var(--green-dark);margin-bottom:16px;">Hablemos de tu <span class="highlight">Proyecto</span></h2>
+          <p style="color:var(--gray-600);margin-bottom:32px;">Cuéntanos sobre tu proyecto o necesidad y te propondremos la solución más adecuada. Primera consulta sin costo.</p>
+
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-item-icon">📞</div>
+              <div class="contact-item-text">
+                <strong>Teléfono</strong>
+                <span>+57 (1) 600-0000<br>+57 310 000-0000 (WhatsApp)</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">✉️</div>
+              <div class="contact-item-text">
+                <strong>Correo Electrónico</strong>
+                <span>info@miningenvironment.com.co<br>comercial@miningenvironment.com.co</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div class="contact-item-text">
+                <strong>Oficina Principal</strong>
+                <span>Cra. 15 # 94-75, Piso 8<br>Bogotá D.C., Colombia</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">🕐</div>
+              <div class="contact-item-text">
+                <strong>Horario de Atención</strong>
+                <span>Lunes a Viernes: 8:00am – 6:00pm<br>Sábados: 9:00am – 1:00pm</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-item-icon">🏢</div>
+              <div class="contact-item-text">
+                <strong>Oficinas Regionales</strong>
+                <span>Medellín · Barranquilla · Bucaramanga<br>Cúcuta · Valledupar</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:32px;padding:20px;background:var(--green-pale);border-radius:var(--radius);border-left:4px solid var(--green-mid);">
+            <strong style="color:var(--green-dark);">🟢 Respuesta Garantizada</strong>
+            <p style="color:var(--gray-600);font-size:.9rem;margin-top:4px;">Respondemos todas las consultas en un plazo máximo de 24 horas hábiles.</p>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3 style="color:var(--green-dark);margin-bottom:24px;">Envíanos un Mensaje</h3>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required />
+              </div>
+              <div class="form-group">
+                <label for="empresa">Empresa / Organización</label>
+                <input type="text" id="empresa" name="empresa" placeholder="Nombre de su empresa" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" placeholder="correo@empresa.com" required />
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono / WhatsApp</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="servicio">Servicio de interés *</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">-- Seleccione una opción --</option>
+                <option>Consultoría Minera</option>
+                <option>Gestión Ambiental / EIA</option>
+                <option>Ingeniería de Proyectos</option>
+                <option>Capacitación / Formación</option>
+                <option>Geomática y SIG</option>
+                <option>Seguridad Minera</option>
+                <option>Cierre y Restauración</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="departamento">Departamento / Ubicación del proyecto</label>
+              <input type="text" id="departamento" name="departamento" placeholder="Ej: Boyacá, Colombia" />
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Descripción del proyecto o consulta *</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos sobre tu proyecto, necesidades específicas, plazos, etc." required></textarea>
+            </div>
+            <div class="form-group" style="display:flex;align-items:flex-start;gap:10px;">
+              <input type="checkbox" id="politica" name="politica" required style="width:auto;margin-top:3px;" />
+              <label for="politica" style="font-weight:400;font-size:.85rem;color:var(--gray-600);">Acepto la <a href="#" style="color:var(--green-mid);">Política de Tratamiento de Datos Personales</a> de Mining &amp; Environment SAS ESP.</label>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:15px;">
+              📨 Enviar Mensaje
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP PLACEHOLDER -->
+  <section class="section-gray" style="padding:0;">
+    <div style="width:100%;height:380px;background:linear-gradient(135deg,var(--green-dark),var(--blue-dark));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;">
+      <div style="font-size:4rem;">📍</div>
+      <h3 style="color:#fff;">Bogotá D.C., Colombia</h3>
+      <p style="color:rgba(255,255,255,.7);">Cra. 15 # 94-75, Piso 8 · Zona Rosa</p>
+      <a href="https://maps.google.com" target="_blank" class="btn btn-outline">Ver en Google Maps →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><div class="footer-logo"><div class="logo-icon">⛏️</div><div class="logo-text"><strong>Mining &amp; Environment</strong><span>SAS ESP</span></div></div><p>Empresa colombiana especializada en servicios técnicos y ambientales para el sector minero.</p><div class="social-links"><a href="#" class="social-link">💼</a><a href="#" class="social-link">📘</a><a href="#" class="social-link">📸</a></div></div>
+        <div class="footer-col"><h4>Servicios</h4><ul><li><a href="servicios.html">▸ Consultoría Minera</a></li><li><a href="servicios.html">▸ Gestión Ambiental</a></li><li><a href="servicios.html">▸ Ingeniería</a></li><li><a href="capacitacion.html">▸ Capacitación</a></li></ul></div>
+        <div class="footer-col"><h4>Empresa</h4><ul><li><a href="nosotros.html">▸ Quiénes Somos</a></li><li><a href="proyectos.html">▸ Proyectos</a></li><li><a href="contacto.html">▸ Contáctenos</a></li></ul></div>
+        <div class="footer-col"><h4>Contacto</h4><ul><li><a href="tel:+5716000000">▸ +57 (1) 600-0000</a></li><li><a href="mailto:info@miningenvironment.com.co">▸ info@miningenvironment.com.co</a></li><li><a href="#">▸ Bogotá D.C., Colombia</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2024 Mining &amp; Environment SAS ESP. Todos los derechos reservados.</span><span>NIT: 900.XXX.XXX-X</span></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/573000000000" class="whatsapp-fab" target="_blank">💬</a>
+  <button class="scroll-top">↑</button>
+  <script src="../js/main.js"></script>
+</body>
+</html>

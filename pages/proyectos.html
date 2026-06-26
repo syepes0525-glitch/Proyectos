@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyectos – Mining & Environment SAS ESP</title>
+  <meta name="description" content="Casos de éxito y proyectos ejecutados por Mining & Environment SAS ESP en el sector minero-ambiental colombiano." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⛏️</text></svg>" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    .filter-bar { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin-bottom:40px; }
+    .filter-btn { padding:8px 22px; border-radius:50px; border:1.5px solid var(--green-mid); background:transparent; color:var(--green-mid); font-weight:600; font-size:.85rem; cursor:pointer; transition:.3s; }
+    .filter-btn.active, .filter-btn:hover { background:var(--green-mid); color:#fff; }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo">
+        <div class="logo-icon">⛏️</div>
+        <div class="logo-text"><strong>Mining &amp; Environment</strong><span>SAS ESP · Colombia</span></div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="proyectos.html" class="active">Proyectos</a></li>
+        <li><a href="capacitacion.html">Capacitación</a></li>
+        <li><a href="contacto.html" class="nav-cta">Contáctenos</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="page-hero">
+    <div class="page-hero-content container">
+      <div class="breadcrumb"><a href="../index.html">Inicio</a><span>/</span><span>Proyectos</span></div>
+      <h1>Proyectos Ejecutados</h1>
+      <p>Más de 120 proyectos exitosos en todo el territorio colombiano respaldan nuestra trayectoria.</p>
+    </div>
+  </div>
+
+  <!-- STATS BAR -->
+  <div style="background:var(--green-mid);padding:32px 0;">
+    <div class="container" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:24px;text-align:center;">
+      <div><span style="font-size:2rem;font-weight:800;color:#fff;display:block;">120+</span><span style="color:rgba(255,255,255,.8);font-size:.85rem;">Proyectos</span></div>
+      <div><span style="font-size:2rem;font-weight:800;color:#fff;display:block;">18</span><span style="color:rgba(255,255,255,.8);font-size:.85rem;">Departamentos</span></div>
+      <div><span style="font-size:2rem;font-weight:800;color:#fff;display:block;">5</span><span style="color:rgba(255,255,255,.8);font-size:.85rem;">Tipos de Mineral</span></div>
+      <div><span style="font-size:2rem;font-weight:800;color:#fff;display:block;">85+</span><span style="color:rgba(255,255,255,.8);font-size:.85rem;">Clientes</span></div>
+    </div>
+  </div>
+
+  <!-- PROJECTS -->
+  <section class="section-light">
+    <div class="container">
+      <h2 class="section-title">Portafolio de <span class="highlight">Proyectos</span></h2>
+      <p class="section-subtitle">Casos representativos de nuestra experiencia en el sector minero-ambiental.</p>
+
+      <div class="filter-bar">
+        <button class="filter-btn active">Todos</button>
+        <button class="filter-btn">Gestión Ambiental</button>
+        <button class="filter-btn">Ingeniería</button>
+        <button class="filter-btn">Consultoría</button>
+        <button class="filter-btn">Restauración</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-image" style="background:linear-gradient(135deg,#1a4a2e,#2d7a4f);">🏔️<div class="proj-overlay"><span>Ver Detalles</span></div></div>
+          <div class="project-body">
+            <p class="project-cat">Gestión Ambiental</p>
+            <h3>EIA Proyecto Minero Cerro Verde</h3>
+            <p>Estudio de Impacto Ambiental para explotación de carbón térmico con plan de restauración de 200 ha y programa de compensación ecosistémica.</p>
+            <div class="project-meta"><span>📍 Cesar</span><span>📅 2023</span><span>⛏️ Carbón</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background:linear-gradient(135deg,#0d3349,#1565a0);">💧<div class="proj-overlay"><span>Ver Detalles</span></div></div>
+          <div class="project-body">
+            <p class="project-cat">Ingeniería</p>
+            <h3>Planta Tratamiento Aguas Ácidas</h3>
+            <p>Diseño e implementación de sistema de neutralización para DAM con capacidad 500 m³/día. Reducción del 98% de metales pesados.</p>
+            <div class="project-meta"><span>📍 Boyacá</span><span>📅 2022</span><span>⛏️ Carbón</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background:linear-gradient(135deg,#5d4037,#795548);">🌱<div class="proj-overlay"><span>Ver Detalles</span></div></div>
+          <div class="project-body">
+            <p class="project-cat">Restauración</p>
+            <h3>Rehabilitación Áreas Degradadas</h3>
+            <p>Plan de cierre y restauración morfológica y vegetal de 350 ha. Reestablecimiento de cobertura boscosa con especies nativas.</p>
+            <div class="project-meta"><span>📍 N. Santander</span><span>📅 2024</span><span>⛏️ Carbón</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background:linear-gradient(135deg,#f9a825,#f57f17);">🥇<div class="proj-overlay"><span>Ver Detalles</span></div></div>
+          <div class="project-body">
+            <p class="project-cat">Consultoría</p>
+            <h3>Optimización Operación Aurífera</h3>
+            <p>Asesoría técnica para formalización y modernización de minería de oro en el Bajo Cauca, con implementación de tecnología limpia.</p>
+            <div class="project-meta"><span>📍 Antioquia</span><span>📅 2023</span><span>⛏️ Oro</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background:linear-gradient(135deg,#37474f,#546e7a);">🏛️<div class="proj-overlay"><span>Ver Detalles</span></div></div>
+          <div class="project-body">
+            <p class="project-cat">Gestión Ambiental</p>
+            <h3>PMA Cantera Materiales de Construcción</h3>
+            <p>Plan de Manejo Ambiental para extracción de agregados con programa de control de emisiones, ruido y manejo de escorrentía.</p>
+            <div class="project-meta"><span>📍 Cundinamarca</span><span>📅 2022</span><span>⛏️ Agregados</span></div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image" style="background:linear-gradient(135deg,#4a148c,#7b1fa2);">💎<div class="proj-overlay"><span>Ver Detalles</span></div></div>
+          <div class="project-body">
+            <p class="project-cat">Ingeniería</p>
+            <h3>Infraestructura Mina Esmeraldas</h3>
+            <p>Diseño de ventilación, sostenimiento y drenaje para mina subterránea de esmeraldas. Incremento del 35% en productividad.</p>
+            <div class="project-meta"><span>📍 Boyacá</span><span>📅 2021</span><span>⛏️ Esmeraldas</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIOS -->
+  <section class="section-green">
+    <div class="container">
+      <h2 class="section-title">Lo que dicen <span class="highlight">Nuestros Clientes</span></h2>
+      <p class="section-subtitle">La satisfacción de nuestros clientes es el mejor indicador de nuestro trabajo.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;">
+        <div style="background:#fff;border-radius:16px;padding:28px;box-shadow:0 2px 8px rgba(0,0,0,.08);border:1px solid #eee;">
+          <p style="color:#757575;font-style:italic;margin-bottom:16px;">"Mining &amp; Environment nos acompañó en todo el proceso de licenciamiento ambiental. Su conocimiento técnico y su gestión ante la ANLA fueron determinantes para la aprobación del proyecto."</p>
+          <div style="display:flex;align-items:center;gap:12px;"><div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#2d7a4f,#4caf7d);display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.2rem;">👷</div><div><strong style="color:#1a4a2e;display:block;">Juan Pablo Ortiz</strong><span style="font-size:.82rem;color:#757575;">Gerente, Carbones del Norte S.A.</span></div></div>
+        </div>
+        <div style="background:#fff;border-radius:16px;padding:28px;box-shadow:0 2px 8px rgba(0,0,0,.08);border:1px solid #eee;">
+          <p style="color:#757575;font-style:italic;margin-bottom:16px;">"El diseño del sistema de tratamiento de aguas fue entregado en tiempo récord y con una calidad técnica impecable. El equipo demostró un profundo conocimiento de nuestra operación."</p>
+          <div style="display:flex;align-items:center;gap:12px;"><div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#1565a0,#42a5c8);display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.2rem;">🌿</div><div><strong style="color:#1a4a2e;display:block;">Claudia Ramírez</strong><span style="font-size:.82rem;color:#757575;">Dir. Ambiental, Mineros S.A.</span></div></div>
+        </div>
+        <div style="background:#fff;border-radius:16px;padding:28px;box-shadow:0 2px 8px rgba(0,0,0,.08);border:1px solid #eee;">
+          <p style="color:#757575;font-style:italic;margin-bottom:16px;">"La capacitación en seguridad minera transformó la cultura de prevención de nuestra empresa. Llevamos 18 meses sin accidentes incapacitantes. Un logro extraordinario."</p>
+          <div style="display:flex;align-items:center;gap:12px;"><div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#f9a825,#f57f17);display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.2rem;">🎓</div><div><strong style="color:#1a4a2e;display:block;">Ricardo Vargas</strong><span style="font-size:.82rem;color:#757575;">HSE Manager, Esmeraldas S.A.</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-main">
+        <div class="footer-brand"><div class="footer-logo"><div class="logo-icon">⛏️</div><div class="logo-text"><strong>Mining &amp; Environment</strong><span>SAS ESP</span></div></div><p>Empresa colombiana especializada en servicios técnicos y ambientales para el sector minero.</p><div class="social-links"><a href="#" class="social-link">💼</a><a href="#" class="social-link">📘</a><a href="#" class="social-link">📸</a></div></div>
+        <div class="footer-col"><h4>Servicios</h4><ul><li><a href="servicios.html">▸ Consultoría Minera</a></li><li><a href="servicios.html">▸ Gestión Ambiental</a></li><li><a href="servicios.html">▸ Ingeniería</a></li><li><a href="capacitacion.html">▸ Capacitación</a></li></ul></div>
+        <div class="footer-col"><h4>Empresa</h4><ul><li><a href="nosotros.html">▸ Quiénes Somos</a></li><li><a href="proyectos.html">▸ Proyectos</a></li><li><a href="contacto.html">▸ Contáctenos</a></li></ul></div>
+        <div class="footer-col"><h4>Contacto</h4><ul><li><a href="tel:+5716000000">▸ +57 (1) 600-0000</a></li><li><a href="mailto:info@miningenvironment.com.co">▸ info@miningenvironment.com.co</a></li><li><a href="#">▸ Bogotá D.C., Colombia</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>© 2024 Mining &amp; Environment SAS ESP. Todos los derechos reservados.</span><span>NIT: 900.XXX.XXX-X</span></div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/573000000000" class="whatsapp-fab" target="_blank">💬</a>
+  <button class="scroll-top">↑</button>
+  <script src="../js/main.js"></script>
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
